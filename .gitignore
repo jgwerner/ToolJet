@@ -28,8 +28,8 @@
 .DS_Store
 /frontend/.firebaserc
 /frontend/.firebase
-/.env
 /docs/.firebase
 /docs/.firebaserc
 /node_modules
 /frontend/cypress/videos
+config.bat
